@@ -1,0 +1,15 @@
+{
+  "scope": "source.json",
+  "completions": [
+    {
+      "trigger": "kavel-shot",
+      "annotation": "Kavel Shot Spec v1",
+      "contents": "{\n  \"schema\": \"kavel.shot-spec/v1\",\n  \"subject\": \"${1:Scene description}\",\n  \"camera\": { \"move\": \"${2:dolly-in}\", \"lens_mm\": 35, \"motion_strength\": 0.65 },\n  \"frame\": { \"aspect_ratio\": \"${3:16:9}\", \"resolution\": \"4k\", \"fps\": 24, \"duration_sec\": ${4:6} },\n  \"audio\": { \"enabled\": true, \"cue\": \"${5:Ambient soundtrack}\" }\n}"
+    },
+    {
+      "trigger": "kavel-mcp",
+      "annotation": "Kavel Remote MCP Config",
+      "contents": "{\n  \"mcpServers\": {\n    \"kavel\": {\n      \"url\": \"https://www.kavel.ai/api/mcp\"\n    }\n  }\n}"
+    }
+  ]
+}

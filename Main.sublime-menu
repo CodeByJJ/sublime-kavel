@@ -1,0 +1,16 @@
+[
+  {
+    "id": "tools",
+    "children": [
+      {
+        "caption": "Kavel Studio",
+        "children": [
+          { "caption": "Insert AI Video Shot Spec (JSON)", "command": "kavel_insert_shot_spec" },
+          { "caption": "Validate Shot Spec JSON", "command": "kavel_validate_shot_spec" },
+          { "caption": "Convert Markdown Script to Shotlist JSON", "command": "kavel_markdown_to_shotlist" },
+          { "caption": "Open OpenAPI & MCP Documentation", "command": "kavel_open_docs" }
+        ]
+      }
+    ]
+  }
+]
